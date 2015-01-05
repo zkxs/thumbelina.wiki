@@ -1,5 +1,5 @@
 ```
-java -jar Thumbelina.jar [OPTIONS] {FOLDER}
+java -jar thumbelina.jar [OPTIONS] {FOLDER}
     Processes all images in FOLDER
 
 OPTIONS:
